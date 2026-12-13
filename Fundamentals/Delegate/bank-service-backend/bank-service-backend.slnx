@@ -1,6 +1,0 @@
-<Solution>
-  <Project Path="banck-services.Application/banck-services.Application.csproj" />
-  <Project Path="bank-service-backend/bank-service-backend.csproj" />
-  <Project Path="bank-service.Domain/bank-service.Domain.csproj" />
-  <Project Path="bank-service.Infrastructure/bank-service.Infrastructure.csproj" />
-</Solution>

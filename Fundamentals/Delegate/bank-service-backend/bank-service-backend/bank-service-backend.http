@@ -1,6 +1,0 @@
-@bank_service_backend_HostAddress = http://localhost:5079
-
-GET {{bank_service_backend_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
