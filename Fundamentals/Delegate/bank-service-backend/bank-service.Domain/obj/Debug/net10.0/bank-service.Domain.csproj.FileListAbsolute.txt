@@ -1,0 +1,12 @@
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\bank-service.Domain\bin\Debug\net10.0\bank-service.Domain.deps.json
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\bank-service.Domain\bin\Debug\net10.0\bank-service.Domain.dll
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\bank-service.Domain\bin\Debug\net10.0\bank-service.Domain.pdb
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\bank-service.Domain\obj\Debug\net10.0\bank-service.Domain.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\bank-service.Domain\obj\Debug\net10.0\bank-service.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\bank-service.Domain\obj\Debug\net10.0\bank-service.Domain.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\bank-service.Domain\obj\Debug\net10.0\bank-service.Domain.AssemblyInfo.cs
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\bank-service.Domain\obj\Debug\net10.0\bank-service.Domain.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\bank-service.Domain\obj\Debug\net10.0\bank-service.Domain.dll
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\bank-service.Domain\obj\Debug\net10.0\refint\bank-service.Domain.dll
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\bank-service.Domain\obj\Debug\net10.0\bank-service.Domain.pdb
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\bank-service.Domain\obj\Debug\net10.0\ref\bank-service.Domain.dll

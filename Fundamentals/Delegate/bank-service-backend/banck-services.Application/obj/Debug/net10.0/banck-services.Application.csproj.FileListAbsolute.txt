@@ -1,0 +1,15 @@
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\banck-services.Application\bin\Debug\net10.0\banck-services.Application.deps.json
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\banck-services.Application\bin\Debug\net10.0\banck-services.Application.dll
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\banck-services.Application\bin\Debug\net10.0\banck-services.Application.pdb
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\banck-services.Application\bin\Debug\net10.0\bank-service.Domain.dll
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\banck-services.Application\bin\Debug\net10.0\bank-service.Domain.pdb
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\banck-services.Application\obj\Debug\net10.0\banck-services.Application.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\banck-services.Application\obj\Debug\net10.0\banck-services.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\banck-services.Application\obj\Debug\net10.0\banck-services.Application.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\banck-services.Application\obj\Debug\net10.0\banck-services.Application.AssemblyInfo.cs
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\banck-services.Application\obj\Debug\net10.0\banck-services.Application.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\banck-services.Application\obj\Debug\net10.0\banck-se.D60E7E86.Up2Date
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\banck-services.Application\obj\Debug\net10.0\banck-services.Application.dll
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\banck-services.Application\obj\Debug\net10.0\refint\banck-services.Application.dll
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\banck-services.Application\obj\Debug\net10.0\banck-services.Application.pdb
+C:\Users\User\Downloads\SENIOR ROADMAP\SENIOR ROADMAP\Fundamentals\Delegate\bank-service-backend\banck-services.Application\obj\Debug\net10.0\ref\banck-services.Application.dll

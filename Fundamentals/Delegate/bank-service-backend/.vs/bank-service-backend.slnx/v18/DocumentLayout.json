@@ -1,0 +1,645 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.infrastructure\\presistence\\generatestatmentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|solutionrelative:bank-service.infrastructure\\presistence\\generatestatmentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.infrastructure\\repository\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|solutionrelative:bank-service.infrastructure\\repository\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71B081B-3B4C-0F13-BF09-008F77239690}|bank-service.Domain\\bank-service.Domain.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.domain\\enums\\customertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71B081B-3B4C-0F13-BF09-008F77239690}|bank-service.Domain\\bank-service.Domain.csproj|solutionrelative:bank-service.domain\\enums\\customertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\banck-services.application\\handller\\getmonthlystatmentshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|solutionrelative:banck-services.application\\handller\\getmonthlystatmentshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\banck-services.application\\feature\\customer\\queries\\getmonthlystatmentsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|solutionrelative:banck-services.application\\feature\\customer\\queries\\getmonthlystatmentsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.infrastructure\\presistence\\configurationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|solutionrelative:bank-service.infrastructure\\presistence\\configurationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8844D72-45A7-E817-4D8C-CC86311A6609}|bank-service-backend\\bank-service-backend.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service-backend\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8844D72-45A7-E817-4D8C-CC86311A6609}|bank-service-backend\\bank-service-backend.csproj|solutionrelative:bank-service-backend\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260720102800_addcustomerType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bank-service.Infrastructure\\Migrations\\20260720102800_addcustomerType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\banck-services.application\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|solutionrelative:banck-services.application\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71B081B-3B4C-0F13-BF09-008F77239690}|bank-service.Domain\\bank-service.Domain.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.domain\\entites\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71B081B-3B4C-0F13-BF09-008F77239690}|bank-service.Domain\\bank-service.Domain.csproj|solutionrelative:bank-service.domain\\entites\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\banck-services.application\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|solutionrelative:banck-services.application\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.infrastructure\\dbcontextfolder\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|solutionrelative:bank-service.infrastructure\\dbcontextfolder\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71B081B-3B4C-0F13-BF09-008F77239690}|bank-service.Domain\\bank-service.Domain.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.domain\\enums\\months.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71B081B-3B4C-0F13-BF09-008F77239690}|bank-service.Domain\\bank-service.Domain.csproj|solutionrelative:bank-service.domain\\enums\\months.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.infrastructure\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|solutionrelative:bank-service.infrastructure\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8844D72-45A7-E817-4D8C-CC86311A6609}|bank-service-backend\\bank-service-backend.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8844D72-45A7-E817-4D8C-CC86311A6609}|bank-service-backend\\bank-service-backend.csproj|solutionrelative:bank-service-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\banck-services.application\\dtos\\monthlystatementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|solutionrelative:banck-services.application\\dtos\\monthlystatementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\banck-services.application\\dtos\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|solutionrelative:banck-services.application\\dtos\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71B081B-3B4C-0F13-BF09-008F77239690}|bank-service.Domain\\bank-service.Domain.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.domain\\entites\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71B081B-3B4C-0F13-BF09-008F77239690}|bank-service.Domain\\bank-service.Domain.csproj|solutionrelative:bank-service.domain\\entites\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71B081B-3B4C-0F13-BF09-008F77239690}|bank-service.Domain\\bank-service.Domain.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.domain\\entites\\monthlystatement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71B081B-3B4C-0F13-BF09-008F77239690}|bank-service.Domain\\bank-service.Domain.csproj|solutionrelative:bank-service.domain\\entites\\monthlystatement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\banck-services.application\\dtos\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|solutionrelative:banck-services.application\\dtos\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71B081B-3B4C-0F13-BF09-008F77239690}|bank-service.Domain\\bank-service.Domain.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.domain\\entites\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71B081B-3B4C-0F13-BF09-008F77239690}|bank-service.Domain\\bank-service.Domain.csproj|solutionrelative:bank-service.domain\\entites\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260715083128_m2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bank-service.Infrastructure\\Migrations\\20260715083128_m2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260715083311_m1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bank-service.Infrastructure\\Migrations\\20260715083311_m1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260714192715_m1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bank-service.Infrastructure\\Migrations\\20260714192715_m1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\banck-services.application\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|solutionrelative:banck-services.application\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.infrastructure\\migrations\\20260716091849_m5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|solutionrelative:bank-service.infrastructure\\migrations\\20260716091849_m5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\banck-services.application\\dtos\\monthstatmentforemaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|solutionrelative:banck-services.application\\dtos\\monthstatmentforemaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8844D72-45A7-E817-4D8C-CC86311A6609}|bank-service-backend\\bank-service-backend.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service-backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A8844D72-45A7-E817-4D8C-CC86311A6609}|bank-service-backend\\bank-service-backend.csproj|solutionrelative:bank-service-backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.infrastructure\\migrations\\20260715141201_m4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|solutionrelative:bank-service.infrastructure\\migrations\\20260715141201_m4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\banck-services.application\\dtos\\transactionsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|solutionrelative:banck-services.application\\dtos\\transactionsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\banck-services.application\\mapping\\mapesterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|solutionrelative:banck-services.application\\mapping\\mapesterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\banck-services.application\\configurationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|solutionrelative:banck-services.application\\configurationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.infrastructure\\migrations\\20260715084312_m3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|solutionrelative:bank-service.infrastructure\\migrations\\20260715084312_m3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.infrastructure\\migrations\\20260715083942_m2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|solutionrelative:bank-service.infrastructure\\migrations\\20260715083942_m2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.infrastructure\\migrations\\20260715083444_m1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|solutionrelative:bank-service.infrastructure\\migrations\\20260715083444_m1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\banck-services.application\\validators\\customervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6841EBFA-4BF7-BAF7-49BB-F797EE7CC112}|banck-services.Application\\banck-services.Application.csproj|solutionrelative:banck-services.application\\validators\\customervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8844D72-45A7-E817-4D8C-CC86311A6609}|bank-service-backend\\bank-service-backend.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service-backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A8844D72-45A7-E817-4D8C-CC86311A6609}|bank-service-backend\\bank-service-backend.csproj|solutionrelative:bank-service-backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8844D72-45A7-E817-4D8C-CC86311A6609}|bank-service-backend\\bank-service-backend.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service-backend\\bank-service-backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A8844D72-45A7-E817-4D8C-CC86311A6609}|bank-service-backend\\bank-service-backend.csproj|solutionrelative:bank-service-backend\\bank-service-backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|c:\\users\\user\\downloads\\senior roadmap\\senior roadmap\\fundamentals\\delegate\\bank-service-backend\\bank-service.infrastructure\\migrations\\20260716122946_m6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2E083BC-9C3B-8238-54C8-FEDA0FC5675C}|bank-service.Infrastructure\\bank-service.Infrastructure.csproj|solutionrelative:bank-service.infrastructure\\migrations\\20260716122946_m6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConfigurationServices.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Presistence\\ConfigurationServices.cs",
+              "RelativeDocumentMoniker": "bank-service.Infrastructure\\Presistence\\ConfigurationServices.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Presistence\\ConfigurationServices.cs",
+              "RelativeToolTip": "bank-service.Infrastructure\\Presistence\\ConfigurationServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T19:04:39.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetMonthlyStatmentsHandler.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Handller\\GetMonthlyStatmentsHandler.cs",
+              "RelativeDocumentMoniker": "banck-services.Application\\Handller\\GetMonthlyStatmentsHandler.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Handller\\GetMonthlyStatmentsHandler.cs",
+              "RelativeToolTip": "banck-services.Application\\Handller\\GetMonthlyStatmentsHandler.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvxsAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T19:15:07.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Repository\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "bank-service.Infrastructure\\Repository\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Repository\\CustomerRepository.cs",
+              "RelativeToolTip": "bank-service.Infrastructure\\Repository\\CustomerRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAUwCMAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T19:05:07.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerType.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Domain\\enums\\CustomerType.cs",
+              "RelativeDocumentMoniker": "bank-service.Domain\\enums\\CustomerType.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Domain\\enums\\CustomerType.cs",
+              "RelativeToolTip": "bank-service.Domain\\enums\\CustomerType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T10:22:56.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GenerateStatmentsService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Presistence\\GenerateStatmentsService.cs",
+              "RelativeDocumentMoniker": "bank-service.Infrastructure\\Presistence\\GenerateStatmentsService.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Presistence\\GenerateStatmentsService.cs",
+              "RelativeToolTip": "bank-service.Infrastructure\\Presistence\\GenerateStatmentsService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwBwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T10:33:19.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetMonthlyStatmentsQuery.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Feature\\Customer\\Queries\\GetMonthlyStatmentsQuery.cs",
+              "RelativeDocumentMoniker": "banck-services.Application\\Feature\\Customer\\Queries\\GetMonthlyStatmentsQuery.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Feature\\Customer\\Queries\\GetMonthlyStatmentsQuery.cs",
+              "RelativeToolTip": "banck-services.Application\\Feature\\Customer\\Queries\\GetMonthlyStatmentsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T19:14:33.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service-backend\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "bank-service-backend\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service-backend\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "bank-service-backend\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvyQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T19:29:07.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260720102800_addcustomerType.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260720102800_addcustomerType.cs",
+              "RelativeDocumentMoniker": "bank-service.Infrastructure\\Migrations\\20260720102800_addcustomerType.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260720102800_addcustomerType.cs",
+              "RelativeToolTip": "bank-service.Infrastructure\\Migrations\\20260720102800_addcustomerType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T10:28:00.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Domain\\Entites\\Customer.cs",
+              "RelativeDocumentMoniker": "bank-service.Domain\\Entites\\Customer.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Domain\\Entites\\Customer.cs",
+              "RelativeToolTip": "bank-service.Domain\\Entites\\Customer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T19:07:26.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Interfaces\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "banck-services.Application\\Interfaces\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Interfaces\\ICustomerRepository.cs",
+              "RelativeToolTip": "banck-services.Application\\Interfaces\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T19:13:51.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomerDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Dtos\\CustomerDto.cs",
+              "RelativeDocumentMoniker": "banck-services.Application\\Dtos\\CustomerDto.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Dtos\\CustomerDto.cs",
+              "RelativeToolTip": "banck-services.Application\\Dtos\\CustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T19:10:56.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Context.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\DbContextFolder\\Context.cs",
+              "RelativeDocumentMoniker": "bank-service.Infrastructure\\DbContextFolder\\Context.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\DbContextFolder\\Context.cs",
+              "RelativeToolTip": "bank-service.Infrastructure\\DbContextFolder\\Context.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAIwKsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T19:05:58.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Months.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Domain\\enums\\Months.cs",
+              "RelativeDocumentMoniker": "bank-service.Domain\\enums\\Months.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Domain\\enums\\Months.cs",
+              "RelativeToolTip": "bank-service.Domain\\enums\\Months.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T09:33:35.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MonthlyStatementDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Dtos\\MonthlyStatementDto.cs",
+              "RelativeDocumentMoniker": "banck-services.Application\\Dtos\\MonthlyStatementDto.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Dtos\\MonthlyStatementDto.cs",
+              "RelativeToolTip": "banck-services.Application\\Dtos\\MonthlyStatementDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T12:16:00.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20260716122946_m6.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260716122946_m6.cs",
+              "RelativeDocumentMoniker": "bank-service.Infrastructure\\Migrations\\20260716122946_m6.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260716122946_m6.cs",
+              "RelativeToolTip": "bank-service.Infrastructure\\Migrations\\20260716122946_m6.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T12:29:46.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service-backend\\Program.cs",
+              "RelativeDocumentMoniker": "bank-service-backend\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service-backend\\Program.cs",
+              "RelativeToolTip": "bank-service-backend\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwCIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T18:44:18.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "bank-service.Infrastructure\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Services\\EmailService.cs",
+              "RelativeToolTip": "bank-service.Infrastructure\\Services\\EmailService.cs",
+              "ViewState": "AgIAABcBAAAAAAAAAAAAACgBAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T10:53:41.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Domain\\Entites\\Account.cs",
+              "RelativeDocumentMoniker": "bank-service.Domain\\Entites\\Account.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Domain\\Entites\\Account.cs",
+              "RelativeToolTip": "bank-service.Domain\\Entites\\Account.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T12:10:58.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MonthlyStatement.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Domain\\Entites\\MonthlyStatement.cs",
+              "RelativeDocumentMoniker": "bank-service.Domain\\Entites\\MonthlyStatement.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Domain\\Entites\\MonthlyStatement.cs",
+              "RelativeToolTip": "bank-service.Domain\\Entites\\MonthlyStatement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T12:14:19.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AccountDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Dtos\\AccountDto.cs",
+              "RelativeDocumentMoniker": "banck-services.Application\\Dtos\\AccountDto.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Dtos\\AccountDto.cs",
+              "RelativeToolTip": "banck-services.Application\\Dtos\\AccountDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAMwA8AAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T09:06:09.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Domain\\Entites\\Transaction.cs",
+              "RelativeDocumentMoniker": "bank-service.Domain\\Entites\\Transaction.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Domain\\Entites\\Transaction.cs",
+              "RelativeToolTip": "bank-service.Domain\\Entites\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T19:09:03.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EmailSettings.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Dtos\\EmailSettings.cs",
+              "RelativeDocumentMoniker": "banck-services.Application\\Dtos\\EmailSettings.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Dtos\\EmailSettings.cs",
+              "RelativeToolTip": "banck-services.Application\\Dtos\\EmailSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T10:48:47.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Interfaces\\IEmailService.cs",
+              "RelativeDocumentMoniker": "banck-services.Application\\Interfaces\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Interfaces\\IEmailService.cs",
+              "RelativeToolTip": "banck-services.Application\\Interfaces\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T10:52:11.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260716091849_m5.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260716091849_m5.cs",
+              "RelativeDocumentMoniker": "bank-service.Infrastructure\\Migrations\\20260716091849_m5.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260716091849_m5.cs",
+              "RelativeToolTip": "bank-service.Infrastructure\\Migrations\\20260716091849_m5.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T09:18:50.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MonthStatmentForEmailDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Dtos\\MonthStatmentForEmailDto.cs",
+              "RelativeDocumentMoniker": "banck-services.Application\\Dtos\\MonthStatmentForEmailDto.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Dtos\\MonthStatmentForEmailDto.cs",
+              "RelativeToolTip": "banck-services.Application\\Dtos\\MonthStatmentForEmailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T16:00:53.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service-backend\\appsettings.json",
+              "RelativeDocumentMoniker": "bank-service-backend\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service-backend\\appsettings.json",
+              "RelativeToolTip": "bank-service-backend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-14T19:17:46.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20260715141201_m4.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260715141201_m4.cs",
+              "RelativeDocumentMoniker": "bank-service.Infrastructure\\Migrations\\20260715141201_m4.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260715141201_m4.cs",
+              "RelativeToolTip": "bank-service.Infrastructure\\Migrations\\20260715141201_m4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T14:12:01.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "TransactionsDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Dtos\\TransactionsDto.cs",
+              "RelativeDocumentMoniker": "banck-services.Application\\Dtos\\TransactionsDto.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Dtos\\TransactionsDto.cs",
+              "RelativeToolTip": "banck-services.Application\\Dtos\\TransactionsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T09:07:37.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MapesterConfig.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Mapping\\MapesterConfig.cs",
+              "RelativeDocumentMoniker": "banck-services.Application\\Mapping\\MapesterConfig.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Mapping\\MapesterConfig.cs",
+              "RelativeToolTip": "banck-services.Application\\Mapping\\MapesterConfig.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T09:34:09.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ConfigurationServices.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\ConfigurationServices.cs",
+              "RelativeDocumentMoniker": "banck-services.Application\\ConfigurationServices.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\ConfigurationServices.cs",
+              "RelativeToolTip": "banck-services.Application\\ConfigurationServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T19:11:29.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20260715084312_m3.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260715084312_m3.cs",
+              "RelativeDocumentMoniker": "bank-service.Infrastructure\\Migrations\\20260715084312_m3.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260715084312_m3.cs",
+              "RelativeToolTip": "bank-service.Infrastructure\\Migrations\\20260715084312_m3.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T08:43:12.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20260715083942_m2.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260715083942_m2.cs",
+              "RelativeDocumentMoniker": "bank-service.Infrastructure\\Migrations\\20260715083942_m2.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260715083942_m2.cs",
+              "RelativeToolTip": "bank-service.Infrastructure\\Migrations\\20260715083942_m2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T08:39:42.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260715083128_m2.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260715083128_m2.cs",
+              "RelativeDocumentMoniker": "bank-service.Infrastructure\\Migrations\\20260715083128_m2.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260715083128_m2.cs",
+              "RelativeToolTip": "bank-service.Infrastructure\\Migrations\\20260715083128_m2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T08:31:28.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260715083311_m1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260715083311_m1.cs",
+              "RelativeDocumentMoniker": "bank-service.Infrastructure\\Migrations\\20260715083311_m1.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260715083311_m1.cs",
+              "RelativeToolTip": "bank-service.Infrastructure\\Migrations\\20260715083311_m1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T08:33:12.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20260715083444_m1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260715083444_m1.cs",
+              "RelativeDocumentMoniker": "bank-service.Infrastructure\\Migrations\\20260715083444_m1.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260715083444_m1.cs",
+              "RelativeToolTip": "bank-service.Infrastructure\\Migrations\\20260715083444_m1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T08:34:44.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20260714192715_m1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260714192715_m1.cs",
+              "RelativeDocumentMoniker": "bank-service.Infrastructure\\Migrations\\20260714192715_m1.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service.Infrastructure\\Migrations\\20260714192715_m1.cs",
+              "RelativeToolTip": "bank-service.Infrastructure\\Migrations\\20260714192715_m1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T19:27:15.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CustomerValidator.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Validators\\CustomerValidator.cs",
+              "RelativeDocumentMoniker": "banck-services.Application\\Validators\\CustomerValidator.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\banck-services.Application\\Validators\\CustomerValidator.cs",
+              "RelativeToolTip": "banck-services.Application\\Validators\\CustomerValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T19:12:22.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service-backend\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "bank-service-backend\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service-backend\\Properties\\launchSettings.json",
+              "RelativeToolTip": "bank-service-backend\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-14T18:49:24.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "bank-service-backend.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service-backend\\bank-service-backend.csproj",
+              "RelativeDocumentMoniker": "bank-service-backend\\bank-service-backend.csproj",
+              "ToolTip": "C:\\Users\\User\\Downloads\\SENIOR ROADMAP\\SENIOR ROADMAP\\Fundamentals\\Delegate\\bank-service-backend\\bank-service-backend\\bank-service-backend.csproj",
+              "RelativeToolTip": "bank-service-backend\\bank-service-backend.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-14T18:45:57.86Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
